@@ -1,25 +1,25 @@
 class Themd < Formula
   desc "Markdown viewer for the terminal with big BBS-style headings and shareable themes"
   homepage "https://themd.sh"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/derFunk/themd/releases/download/v0.1.0/themd-aarch64-apple-darwin.tar.xz"
-      sha256 "868b0082d69469b53524e2e63ba985b48c385e6f63ac414d873b0a79ed8fdc7e"
+      url "https://github.com/derFunk/themd/releases/download/v0.2.0/themd-aarch64-apple-darwin.tar.xz"
+      sha256 "0037dbb7e1d83b69fa3f03ae8f8eff5c3f6987aea72a59dd6d580725decaabef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/derFunk/themd/releases/download/v0.1.0/themd-x86_64-apple-darwin.tar.xz"
-      sha256 "b994ff4ea015045056f7a57ed0ca77068690ed8d1e8e5544b8d3ba7f68ebaf07"
+      url "https://github.com/derFunk/themd/releases/download/v0.2.0/themd-x86_64-apple-darwin.tar.xz"
+      sha256 "736c792b5662d12e8552e4bd6a34ceadc07df3934e7d0b6242c04ab3fe07da35"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/derFunk/themd/releases/download/v0.1.0/themd-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d9baa9af9e10c8641ee4cb162b85f90a342fd4f35148a45540f627f56a500213"
+      url "https://github.com/derFunk/themd/releases/download/v0.2.0/themd-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9d27950634b559f8aa49dc3dd1d7f3b1ee529a047c5890f0a887eed275ff7221"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/derFunk/themd/releases/download/v0.1.0/themd-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9ffa6a2269fac588579d8d6aa176175c29d946c0dcd0e86b8d6c81a03f10c479"
+      url "https://github.com/derFunk/themd/releases/download/v0.2.0/themd-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f8412a7fd49a0bbfa3fe97976c68f124eb4fcc8b2aa444004ffca3816a93fc95"
     end
   end
   license "MIT"
